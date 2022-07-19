@@ -1,7 +1,8 @@
+## SWAPI
 * [Home][home]
-# Help
+## Help
 * [Download][download]
-# API
+## API
 
 [home]: https://github.com/Norbit4/SimpleWorldAPI/wiki
 [download]: https://github.com/Norbit4/SimpleWorldAPI/wiki/Download-plugin
