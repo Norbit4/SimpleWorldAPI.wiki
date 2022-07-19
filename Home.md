@@ -4,9 +4,6 @@
 
 >If you have any suggestions/questions please contact BORBI#2685
 #
-## Pages
-[Download](link "Click")
+## Download plugin!
+[Download](https://github.com/Norbit4/SimpleWorldAPI/wiki/Download-plugin "Click")
 
-[Commands](link "Click")
-
-[API](link "Click")
