@@ -13,7 +13,7 @@
             .build();
 
 ```
-see more options here:
+see more options here: [Settings](https://github.com/Norbit4/SimpleWorldAPI/wiki/Settings "Click")
 
 ## Creating a new world:
 ```java
