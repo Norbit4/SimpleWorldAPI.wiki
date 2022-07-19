@@ -16,7 +16,7 @@
 | Fall damage |Enables fall damage in the world|
 | Center block |Spawns a bedrock block on the cords x:0 y:61 z:0|
 | Temp world |**The temporary world will be deleted when the server is restarted!**|
-| Template world |The template world will be unloaded when it is copied, this allows you to **increase the speed** of copying worlds! Recommended for mini-game servers!|
+| Template world |The template world will be unloaded when it is copied, this allows you to **increase the speed of copying worlds**! Recommended for mini-game servers!|
 | Break blocks |Allows players to destroy blocks without the ***swapi.break.[world-name]*** permission|
 | Place blocks |Allows players to destroy blocks without the ***swapi.place.[world-name]*** permission|
 |(**BETA**) Gravity |Enables gravity in the world (Falling gravel etc.)|
