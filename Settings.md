@@ -1,6 +1,21 @@
-#  **World settings**
+#  **Settings**
 >note: "(**Beta**)" - this setting is not fully functional
+##
+## Generator settings
+- **void** - generates empty world
+- **normal** - generates default minecraft world
+- **flat** - generates super flat world
+- **large_biomes** - generates a default minecraft world with much larger biomes
+- **nether** - generates default nether world
+- **end** - generates default end world
 #
+## Difficulty
+- peaceful
+- easy
+- normal
+- hard
+##
+## World settings 
 | Setting  | Description |
 | ------------- | ------------- |
 | PVP | Enables pvp in the world|
