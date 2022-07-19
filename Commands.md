@@ -20,7 +20,7 @@ Args:
 
 **/swapi create [world-name]** - opens up the gui for creating the world
 
-world settings are described here: [World settings](link "Click")
+world settings are described here: [World settings](https://github.com/Norbit4/SimpleWorldAPI/wiki/Settings "Click")
 
 >ex:
 >
@@ -59,7 +59,7 @@ Temporary clone:
 
 ***(true/false) default:false***
 
-more about world settings: [World settings](link "Click")
+more about world settings: [World settings](https://github.com/Norbit4/SimpleWorldAPI/wiki/Settings "Click")
 #
 ## Load world:
 
